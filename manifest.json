@@ -1,0 +1,828 @@
+{
+    "manifest_version": "1.0.23",
+    "title": "Atomic",
+    "page_builder": "elementor",
+    "kit_version": "1.0.0",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/global-kit-styles.jpg",
+            "source": "templates\/global.json",
+            "preview_url": "https:\/\/kit.sociolib.com",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": null,
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Header",
+            "screenshot": "screenshots\/header.jpg",
+            "source": "templates\/header.json",
+            "preview_url": "https:\/\/kit.sociolib.com\/atomic\/template-kit\/header\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Footer",
+            "screenshot": "screenshots\/footer.jpg",
+            "source": "templates\/footer.json",
+            "preview_url": "https:\/\/kit.sociolib.com\/atomic\/template-kit\/footer\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Home",
+            "screenshot": "screenshots\/home.jpg",
+            "source": "templates\/home.json",
+            "preview_url": "https:\/\/kit.sociolib.com\/atomic\/template-kit\/home\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "News",
+            "screenshot": "screenshots\/news.jpg",
+            "source": "templates\/news.json",
+            "preview_url": "https:\/\/kit.sociolib.com\/atomic\/template-kit\/news\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "archive-blog",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Services",
+            "screenshot": "screenshots\/services.jpg",
+            "source": "templates\/services.json",
+            "preview_url": "https:\/\/kit.sociolib.com\/atomic\/template-kit\/services\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Research",
+            "screenshot": "screenshots\/research.jpg",
+            "source": "templates\/research.json",
+            "preview_url": "https:\/\/kit.sociolib.com\/atomic\/template-kit\/research\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "About",
+            "screenshot": "screenshots\/about.jpg",
+            "source": "templates\/about.json",
+            "preview_url": "https:\/\/kit.sociolib.com\/atomic\/template-kit\/about\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Single Service",
+            "screenshot": "screenshots\/single-service.jpg",
+            "source": "templates\/single-service.json",
+            "preview_url": "https:\/\/kit.sociolib.com\/atomic\/template-kit\/single-service\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact",
+            "screenshot": "screenshots\/contact.jpg",
+            "source": "templates\/contact.json",
+            "preview_url": "https:\/\/kit.sociolib.com\/atomic\/template-kit\/contact\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Post",
+            "screenshot": "screenshots\/post.jpg",
+            "source": "templates\/post.json",
+            "preview_url": "https:\/\/kit.sociolib.com\/atomic\/template-kit\/post\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-post",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "Elementor",
+            "version": "3.25.1",
+            "file": "elementor\/elementor.php",
+            "author": "Elementor.com"
+        },
+        {
+            "name": "ElementsKit Lite",
+            "version": "3.3.1",
+            "file": "elementskit-lite\/elementskit-lite.php",
+            "author": "Wpmet"
+        }
+    ],
+    "images": [
+        {
+            "filename": "atom.png",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/atomic\/wp-content\/uploads\/sites\/17\/2024\/10\/atom.png",
+            "templates": [
+                {
+                    "source": "templates\/header.json",
+                    "name": "Header"
+                }
+            ],
+            "filesize": 4984,
+            "dimensions": [
+                329,
+                101
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "atom2.png",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/atomic\/wp-content\/uploads\/sites\/17\/2024\/10\/atom2.png",
+            "templates": [
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                }
+            ],
+            "filesize": 5312,
+            "dimensions": [
+                329,
+                101
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "15.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/atomic\/wp-content\/uploads\/sites\/17\/2024\/10\/15-800x1087.webp",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 242212,
+            "dimensions": [
+                850,
+                1155
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/FEYHQWSNGR"
+        },
+        {
+            "filename": "02.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/atomic\/wp-content\/uploads\/sites\/17\/2024\/10\/02.webp",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 28536,
+            "dimensions": [
+                500,
+                600
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/FEYHQWSNGR"
+        },
+        {
+            "filename": "13.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/atomic\/wp-content\/uploads\/sites\/17\/2024\/10\/13.webp",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/single-service.json",
+                    "name": "Single Service"
+                },
+                {
+                    "source": "templates\/post.json",
+                    "name": "Post"
+                }
+            ],
+            "filesize": 14690,
+            "dimensions": [
+                500,
+                600
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/unsplash.com\/photos\/blue-and-black-vinyl-record-bcqDxjddPGk"
+        },
+        {
+            "filename": "04.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/atomic\/wp-content\/uploads\/sites\/17\/2024\/10\/04.webp",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 47980,
+            "dimensions": [
+                500,
+                600
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/FEYHQWSNGR"
+        },
+        {
+            "filename": "05.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/atomic\/wp-content\/uploads\/sites\/17\/2024\/10\/05.webp",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 26028,
+            "dimensions": [
+                500,
+                600
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/FEYHQWSNGR"
+        },
+        {
+            "filename": "06.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/atomic\/wp-content\/uploads\/sites\/17\/2024\/10\/06.webp",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 29754,
+            "dimensions": [
+                500,
+                600
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/FEYHQWSNGR"
+        },
+        {
+            "filename": "07.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/atomic\/wp-content\/uploads\/sites\/17\/2024\/10\/07-800x450.webp",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 112772,
+            "dimensions": [
+                1920,
+                1080
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/FEYHQWSNGR"
+        },
+        {
+            "filename": "08.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/atomic\/wp-content\/uploads\/sites\/17\/2024\/10\/08.webp",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/research.json",
+                    "name": "Research"
+                }
+            ],
+            "filesize": 18744,
+            "dimensions": [
+                600,
+                450
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/FEYHQWSNGR"
+        },
+        {
+            "filename": "09.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/atomic\/wp-content\/uploads\/sites\/17\/2024\/10\/09.webp",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/research.json",
+                    "name": "Research"
+                }
+            ],
+            "filesize": 46638,
+            "dimensions": [
+                600,
+                450
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/FEYHQWSNGR"
+        },
+        {
+            "filename": "10.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/atomic\/wp-content\/uploads\/sites\/17\/2024\/10\/10.webp",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/research.json",
+                    "name": "Research"
+                }
+            ],
+            "filesize": 32388,
+            "dimensions": [
+                600,
+                450
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/FEYHQWSNGR"
+        },
+        {
+            "filename": "14.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/atomic\/wp-content\/uploads\/sites\/17\/2024\/10\/14.webp",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 45896,
+            "dimensions": [
+                800,
+                960
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/FEYHQWSNGR"
+        },
+        {
+            "filename": "12.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/atomic\/wp-content\/uploads\/sites\/17\/2024\/10\/12-800x450.webp",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 153544,
+            "dimensions": [
+                1920,
+                1080
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/FEYHQWSNGR"
+        },
+        {
+            "filename": "36.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/atomic\/wp-content\/uploads\/sites\/17\/2024\/11\/36-800x400.webp",
+            "templates": [
+                {
+                    "source": "templates\/news.json",
+                    "name": "News"
+                }
+            ],
+            "filesize": 54118,
+            "dimensions": [
+                1920,
+                960
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/FEYHQWSNGR"
+        },
+        {
+            "filename": "22.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/atomic\/wp-content\/uploads\/sites\/17\/2024\/11\/22-800x400.webp",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/post.json",
+                    "name": "Post"
+                }
+            ],
+            "filesize": 43334,
+            "dimensions": [
+                1920,
+                960
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/FEYHQWSNGR"
+        },
+        {
+            "filename": "16.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/atomic\/wp-content\/uploads\/sites\/17\/2024\/11\/16.webp",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 17410,
+            "dimensions": [
+                500,
+                600
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/FEYHQWSNGR"
+        },
+        {
+            "filename": "17.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/atomic\/wp-content\/uploads\/sites\/17\/2024\/11\/17.webp",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 14584,
+            "dimensions": [
+                500,
+                600
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/FEYHQWSNGR"
+        },
+        {
+            "filename": "18.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/atomic\/wp-content\/uploads\/sites\/17\/2024\/11\/18.webp",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 20588,
+            "dimensions": [
+                500,
+                600
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/FEYHQWSNGR"
+        },
+        {
+            "filename": "19.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/atomic\/wp-content\/uploads\/sites\/17\/2024\/11\/19.webp",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 16780,
+            "dimensions": [
+                500,
+                600
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/unsplash.com\/photos\/a-group-of-plastic-cups-sitting-on-top-of-a-machine-2fyeLhUeYpg"
+        },
+        {
+            "filename": "20.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/atomic\/wp-content\/uploads\/sites\/17\/2024\/11\/20.webp",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 25306,
+            "dimensions": [
+                500,
+                600
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/FEYHQWSNGR"
+        },
+        {
+            "filename": "03.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/atomic\/wp-content\/uploads\/sites\/17\/2024\/10\/03.webp",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 25290,
+            "dimensions": [
+                500,
+                600
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/FEYHQWSNGR"
+        },
+        {
+            "filename": "21.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/atomic\/wp-content\/uploads\/sites\/17\/2024\/11\/21.webp",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 27102,
+            "dimensions": [
+                500,
+                600
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/FEYHQWSNGR"
+        },
+        {
+            "filename": "23.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/atomic\/wp-content\/uploads\/sites\/17\/2024\/11\/23-800x335.webp",
+            "templates": [
+                {
+                    "source": "templates\/research.json",
+                    "name": "Research"
+                }
+            ],
+            "filesize": 29660,
+            "dimensions": [
+                1920,
+                804
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/FEYHQWSNGR"
+        },
+        {
+            "filename": "24.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/atomic\/wp-content\/uploads\/sites\/17\/2024\/11\/24.webp",
+            "templates": [
+                {
+                    "source": "templates\/research.json",
+                    "name": "Research"
+                }
+            ],
+            "filesize": 24846,
+            "dimensions": [
+                600,
+                450
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/unsplash.com\/photos\/clear-glass-bottle-IFpQtennlj8"
+        },
+        {
+            "filename": "25.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/atomic\/wp-content\/uploads\/sites\/17\/2024\/11\/25.webp",
+            "templates": [
+                {
+                    "source": "templates\/research.json",
+                    "name": "Research"
+                }
+            ],
+            "filesize": 27702,
+            "dimensions": [
+                600,
+                450
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/FEYHQWSNGR"
+        },
+        {
+            "filename": "26.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/atomic\/wp-content\/uploads\/sites\/17\/2024\/11\/26.webp",
+            "templates": [
+                {
+                    "source": "templates\/research.json",
+                    "name": "Research"
+                }
+            ],
+            "filesize": 22850,
+            "dimensions": [
+                600,
+                450
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/unsplash.com\/photos\/clear-glass-measuring-cup-on-white-table-cuqp2Jzz_lY"
+        },
+        {
+            "filename": "34.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/atomic\/wp-content\/uploads\/sites\/17\/2024\/11\/34-800x400.webp",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 36740,
+            "dimensions": [
+                1920,
+                960
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/FEYHQWSNGR"
+        },
+        {
+            "filename": "29.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/atomic\/wp-content\/uploads\/sites\/17\/2024\/11\/29.webp",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 6526,
+            "dimensions": [
+                200,
+                200
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/FEYHQWSNGR"
+        },
+        {
+            "filename": "30.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/atomic\/wp-content\/uploads\/sites\/17\/2024\/11\/30.webp",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 8820,
+            "dimensions": [
+                200,
+                200
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/FEYHQWSNGR"
+        },
+        {
+            "filename": "31.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/atomic\/wp-content\/uploads\/sites\/17\/2024\/11\/31.webp",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 7048,
+            "dimensions": [
+                200,
+                200
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/FEYHQWSNGR"
+        },
+        {
+            "filename": "32.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/atomic\/wp-content\/uploads\/sites\/17\/2024\/11\/32-800x400.webp",
+            "templates": [
+                {
+                    "source": "templates\/single-service.json",
+                    "name": "Single Service"
+                }
+            ],
+            "filesize": 34492,
+            "dimensions": [
+                1920,
+                960
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/FEYHQWSNGR"
+        },
+        {
+            "filename": "33.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/atomic\/wp-content\/uploads\/sites\/17\/2024\/11\/33-800x533.webp",
+            "templates": [
+                {
+                    "source": "templates\/single-service.json",
+                    "name": "Single Service"
+                }
+            ],
+            "filesize": 37870,
+            "dimensions": [
+                1080,
+                720
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/FEYHQWSNGR"
+        },
+        {
+            "filename": "35.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/atomic\/wp-content\/uploads\/sites\/17\/2024\/11\/35-800x339.webp",
+            "templates": [
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                }
+            ],
+            "filesize": 30352,
+            "dimensions": [
+                1920,
+                814
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/FEYHQWSNGR"
+        },
+        {
+            "filename": "37.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/atomic\/wp-content\/uploads\/sites\/17\/2024\/11\/37-800x533.webp",
+            "templates": [
+                {
+                    "source": "templates\/post.json",
+                    "name": "Post"
+                }
+            ],
+            "filesize": 44344,
+            "dimensions": [
+                1080,
+                720
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/FEYHQWSNGR"
+        }
+    ]
+}
